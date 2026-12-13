@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mengalihkan ke SiKurir...</title>
+    <script>
+      (function () {
+        var configured = '__SIKURIR_BASE__';
+        var base =
+          configured && configured.indexOf('__') !== 0
+            ? configured
+            : (function () {
+                var segments = window.location.pathname.split('/').filter(Boolean);
+                return segments.length > 0 ? '/' + segments[0] + '/' : '/';
+              })();
+        var search = window.location.search || '';
+        var hash = window.location.hash || '';
+        window.location.replace(base + 'index.html' + search + hash);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Mengalihkan ke halaman utama SiKurir...</p>
+  </body>
+</html>

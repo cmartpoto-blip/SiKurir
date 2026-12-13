@@ -1,0 +1,6 @@
+{
+  "name": "SiKurir — Koordinasi Pengantaran Barang",
+  "description": "Sistem koordinasi pengantaran barang dan jasa untuk perusahaan retail, driver, dan customer dengan pelacakan lokasi langsung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
